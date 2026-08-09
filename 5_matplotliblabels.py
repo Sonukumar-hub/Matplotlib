@@ -1,17 +1,17 @@
 
 #---------------- creates label for plot
 
-# import matplotlib.pyplot as plt
-# import numpy as np 
+import matplotlib.pyplot as plt
+import numpy as np 
 
-# xx = np.array([80,85,90,95,100,105,110,115,120,125])
-# yy = np.array([240,250,260,270,280,290,300,310,320,330])
+xx = np.array([80,85,90,95,100,105,110,115,120,125])
+yy = np.array([240,250,260,270,280,290,300,310,320,330])
 
-# plt.plot(xx,yy)
-# plt.title("Health Monitor")
-# plt.xlabel("Average Oxygen")
-# plt.ylabel("Our calories")
-# plt.show()
+plt.plot(xx,yy)
+plt.title("Health Monitor")
+plt.xlabel("Average Oxygen")
+plt.ylabel("Our calories")
+plt.show()
 
 
 # --------------------Now we will set the font properties for title and labels
