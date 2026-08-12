@@ -87,7 +87,7 @@ plt.show()
 
 
 
-# -------------you can also inculde colorbar into the plot
+# -------------you can also inculde color bar into the plot
 
 
 import matplotlib.pyplot as plt
